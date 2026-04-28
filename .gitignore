@@ -1,0 +1,17 @@
+# Logs générés par le script
+logs/*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environnement
+.env
